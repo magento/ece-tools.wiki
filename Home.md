@@ -2,7 +2,7 @@
 
 To be able to run ECE-Tools locally without using Git-branches, create a binary file `./bin/dev-ece-tools`:
 
-```bash
+```php
 #!/usr/bin/env php
 <?php
 /**
